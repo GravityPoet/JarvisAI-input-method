@@ -1,0 +1,5 @@
+.DS_Store
+*.log
+tmp/
+.env
+hs_voice_input*.wav
